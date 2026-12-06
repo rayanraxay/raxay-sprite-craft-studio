@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Runtime data
+instance/
+media/uploads/
+settings.json
+scratch/
+unimportant saves/
+
+# Builds and archives
+build/
+dist/
+*.zip
+*.exe
+*.spec.bak
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
